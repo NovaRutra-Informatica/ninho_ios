@@ -7,7 +7,7 @@ let package = Package(
     products: [.library(name: "NinhoCore", targets: ["NinhoCore"]),
                .library(name: "NinhoWidgetSupport", targets: ["NinhoWidgetSupport"])],
     dependencies: [
-        .package(url: "https://github.com/weichsel/ZIPFoundation.git", exact: "0.9.20"),
+        .package(url: "https://github.com/weichsel/ZIPFoundation.git", exact: "0.9.21"),
         .package(url: "https://github.com/apple/swift-crypto.git", exact: "5.0.1")
     ],
     targets: [
